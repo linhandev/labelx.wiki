@@ -1,5 +1,6 @@
 Welcome to the labelx wiki!
 
-dir结尾的路径都是文件夹
+dir结尾的路径都是文件夹路径
 file_path结尾的都是文件的路径
+path结尾的不一定是文件路径还是文件夹路径
 name结尾的都是文件名
